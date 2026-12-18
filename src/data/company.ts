@@ -25,12 +25,12 @@ export const branches = [
 ];
 
 export const services = [
-  { slug: 'suku-cadang', title: 'Penjualan Suku Cadang', description: 'Suku cadang untuk mendukung kebutuhan peralatan pelanggan. Hubungi tim TOC untuk mendiskusikan komponen yang sesuai dengan peralatan Anda.', image: '/assets/company/service-spare-parts.png' },
-  { slug: 'maintenance', title: 'Maintenance Rutin', description: 'Perawatan rutin untuk membantu menjaga fungsi peralatan. Kebutuhan pemeliharaan dapat dikonsultasikan bersama Service Department TOC.', image: '/assets/products/medical-equipment.png' },
-  { slug: 'office-hour-medical', title: 'Office Hour Medical', description: 'Saluran konsultasi kebutuhan servis peralatan medis melalui Service Department. Konfirmasikan pengaturan layanan langsung kepada tim TOC.', image: '/assets/company/service-medical.png' },
-  { slug: 'instalasi-pelatihan', title: 'Instalasi dan Pelatihan', description: 'Pendampingan instalasi dan pelatihan penggunaan produk agar pengguna dapat memahami pengoperasian peralatan dengan lebih baik.', image: '/assets/company/service-installation.png' },
-  { slug: 'workshop', title: 'Workshop', description: 'Workshop dan fasilitas pendukung untuk presentasi serta pengenalan produk kepada pelanggan.', image: '/assets/company/service-workshop.png' },
-  { slug: 'evaluasi', title: 'Evaluasi', description: 'Pengecekan fasilitas sesuai prosedur operasional yang diterapkan TOC untuk kebutuhan pelanggan.', image: '/assets/company/service-evaluation.png' },
+  { slug: 'suku-cadang', title: 'Penjualan Suku Cadang', description: 'Suku cadang untuk mendukung kebutuhan peralatan pelanggan. Hubungi tim TOC untuk mendiskusikan komponen yang sesuai dengan peralatan Anda.', image: '/assets/company/service-spare-parts.webp' },
+  { slug: 'maintenance', title: 'Maintenance Rutin', description: 'Perawatan rutin untuk membantu menjaga fungsi peralatan. Kebutuhan pemeliharaan dapat dikonsultasikan bersama Service Department TOC.', image: '/assets/products/medical-equipment.webp' },
+  { slug: 'office-hour-medical', title: 'Office Hour Medical', description: 'Saluran konsultasi kebutuhan servis peralatan medis melalui Service Department. Konfirmasikan pengaturan layanan langsung kepada tim TOC.', image: '/assets/company/service-medical.webp' },
+  { slug: 'instalasi-pelatihan', title: 'Instalasi dan Pelatihan', description: 'Pendampingan instalasi dan pelatihan penggunaan produk agar pengguna dapat memahami pengoperasian peralatan dengan lebih baik.', image: '/assets/company/service-installation.webp' },
+  { slug: 'workshop', title: 'Workshop', description: 'Workshop dan fasilitas pendukung untuk presentasi serta pengenalan produk kepada pelanggan.', image: '/assets/company/service-workshop.webp' },
+  { slug: 'evaluasi', title: 'Evaluasi', description: 'Pengecekan fasilitas sesuai prosedur operasional yang diterapkan TOC untuk kebutuhan pelanggan.', image: '/assets/company/service-evaluation.webp' },
 ];
 
 export const sectors = [

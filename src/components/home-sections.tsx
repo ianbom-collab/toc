@@ -7,7 +7,7 @@ import { articles } from '@/data/articles';
 import { services } from '@/data/company';
 
 export function Hero() {
-  return <section className="home-hero photo-panel"><Image src="/assets/hero/toc-city.jpg" alt="Panorama kota yang digunakan pada situs resmi TOC, sebagai ilustrasi" fill priority sizes="1920px" className="panel-image"/><div className="photo-overlay"/><div className="container hero-content"><h1>Teknologi Tepat untuk Kebutuhan Profesional Anda</h1><p>Peralatan medis, pendidikan, laboratorium, dan industri. PT Tamara Overseas Corporindo mendukung kebutuhan teknologi institusi Anda.</p><div className="hero-actions"><ActionLink href="/tentang">Tentang Kami</ActionLink><ActionLink href="/kontak" outline>Diskusi Kebutuhan Anda</ActionLink></div></div></section>;
+  return <section className="home-hero photo-panel"><Image src="/assets/hero/toc-city.webp" alt="Panorama kota yang digunakan pada situs resmi TOC, sebagai ilustrasi" fill priority sizes="1920px" className="panel-image"/><div className="photo-overlay"/><div className="container hero-content"><h1>Teknologi Tepat untuk Kebutuhan Profesional Anda</h1><p>Peralatan medis, pendidikan, laboratorium, dan industri. PT Tamara Overseas Corporindo mendukung kebutuhan teknologi institusi Anda.</p><div className="hero-actions"><ActionLink href="/tentang">Tentang Kami</ActionLink><ActionLink href="/kontak" outline>Diskusi Kebutuhan Anda</ActionLink></div></div></section>;
 }
 
 export function Challenges() {
@@ -16,7 +16,7 @@ export function Challenges() {
 }
 
 export function CompanySolution() {
-  return <section className="solution-section photo-panel"><Image src="/assets/hero/toc-city.jpg" alt="" fill sizes="1920px" className="panel-image"/><div className="photo-overlay"/><div className="container solution-content"><h2>TOC Hadir untuk Mendukung Kebutuhan Teknologi Profesional</h2><p>Pengadaan peralatan teknologi untuk pendidikan dan industri, distribusi alat kesehatan, serta layanan instalasi, pelatihan, dan perawatan. Dukungan yang berangkat dari kebutuhan institusi Anda.</p><ActionLink href="/tentang" outline>Pelajari Lebih Lanjut</ActionLink><Statistics/></div></section>;
+  return <section className="solution-section photo-panel"><Image src="/assets/hero/toc-city.webp" alt="" fill sizes="1920px" className="panel-image"/><div className="photo-overlay"/><div className="container solution-content"><h2>TOC Hadir untuk Mendukung Kebutuhan Teknologi Profesional</h2><p>Pengadaan peralatan teknologi untuk pendidikan dan industri, distribusi alat kesehatan, serta layanan instalasi, pelatihan, dan perawatan. Dukungan yang berangkat dari kebutuhan institusi Anda.</p><ActionLink href="/tentang" outline>Pelajari Lebih Lanjut</ActionLink><Statistics/></div></section>;
 }
 
 export function ProductShowcase() {
@@ -24,11 +24,11 @@ export function ProductShowcase() {
 }
 
 export function QualityStatement() {
-  return <section className="quality-section photo-panel"><Image src="/assets/hero/toc-city.jpg" alt="" fill sizes="1920px" className="panel-image"/><div className="photo-overlay"/><div className="container quality-content"><h2>Komitmen pada mutu, teknologi, dan pelayanan profesional. TOC menyediakan peralatan kesehatan, laboratorium, pendidikan, dan industri, didukung kerja sama tim serta layanan bagi kebutuhan pelanggan.</h2><SectorCarousel/></div></section>;
+  return <section className="quality-section photo-panel"><Image src="/assets/hero/toc-city.webp" alt="" fill sizes="1920px" className="panel-image"/><div className="photo-overlay"/><div className="container quality-content"><h2>Komitmen pada mutu, teknologi, dan pelayanan profesional. TOC menyediakan peralatan kesehatan, laboratorium, pendidikan, dan industri, didukung kerja sama tim serta layanan bagi kebutuhan pelanggan.</h2><SectorCarousel/></div></section>;
 }
 
 export function StandardsSection() {
-  return <section className="standards-section section-pad"><div className="container standards-grid"><div><h2>Mutu Peralatan dan Dukungan di Setiap Kebutuhan</h2><div className="company-photo"><Image src="/assets/company/toc-company.png" alt="Foto kebersamaan perusahaan yang dipublikasikan TOC" width={800} height={533} sizes="(max-width: 800px) 100vw, 550px"/></div></div><div className="standards-content"><p>Produk dan layanan TOC mencakup kebutuhan alat kesehatan, laboratorium, pendidikan, serta industri. Dukungan pelanggan menjadi bagian dari informasi layanan resmi perusahaan.</p><h3>Layanan & Dukungan</h3><div className="support-grid">{services.map((service,index)=><Link key={service.slug} href={`/layanan#${service.slug}`}><span>0{index+1}</span><p>{service.title}</p></Link>)}</div><h3>Merek pada Situs TOC</h3><div className="partner-logos">{[['randox','Randox'],['nova','Nova'],['unisis','Unisis'],['mts','MTS'],['chester','Chester'],['armfield','Armfield']].map(([file,name])=><Image key={file} src={`/assets/partners/${file}.${file==='chester'?'jpg':'png'}`} alt={name} width={100} height={100}/>)}</div><p className="source-caption">Logo merek, bukan tanda sertifikasi TOC.</p></div></div></section>;
+  return <section className="standards-section section-pad"><div className="container standards-grid"><div><h2>Mutu Peralatan dan Dukungan di Setiap Kebutuhan</h2><div className="company-photo"><Image src="/assets/company/toc-company.webp" alt="Foto kebersamaan perusahaan yang dipublikasikan TOC" width={800} height={533} sizes="(max-width: 800px) 100vw, 550px"/></div></div><div className="standards-content"><p>Produk dan layanan TOC mencakup kebutuhan alat kesehatan, laboratorium, pendidikan, serta industri. Dukungan pelanggan menjadi bagian dari informasi layanan resmi perusahaan.</p><h3>Layanan & Dukungan</h3><div className="support-grid">{services.map((service,index)=><Link key={service.slug} href={`/layanan#${service.slug}`}><span>0{index+1}</span><p>{service.title}</p></Link>)}</div><h3>Merek pada Situs TOC</h3><div className="partner-logos">{[['randox','Randox'],['nova','Nova'],['unisis','Unisis'],['mts','MTS'],['chester','Chester'],['armfield','Armfield']].map(([file,name])=><Image key={file} src={`/assets/partners/${file}.${file==='chester'?'jpg':'png'}`} alt={name} width={100} height={100}/>)}</div><p className="source-caption">Logo merek, bukan tanda sertifikasi TOC.</p></div></div></section>;
 }
 
 export function ArticlePreview() {

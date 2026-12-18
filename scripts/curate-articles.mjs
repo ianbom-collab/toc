@@ -3,7 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 const posts=JSON.parse(await readFile('artifacts/source/posts.json','utf8'));
 const summaries=[
   {
-    slug:'apa-itu-earthquake-simulator-unit',category:'Teknologi',image:'/assets/products/earthquake-simulator.png',
+    slug:'apa-itu-earthquake-simulator-unit',category:'Teknologi',image:'/assets/products/earthquake-simulator.webp',
     excerpt:'Mengenal teknologi simulasi gempa dan perannya dalam pembelajaran serta penelitian respons struktur bangunan.',
     blocks:[
       {type:'paragraph',text:'Publikasi TOC memperkenalkan Earthquake Simulator Unit sebagai fasilitas untuk mempelajari pengaruh getaran gempa pada bangunan dan infrastruktur. Simulator membantu mereproduksi gerakan tertentu sehingga respons struktur dapat diamati dalam pengujian.'},
@@ -14,7 +14,7 @@ const summaries=[
     ],
   },
   {
-    slug:'mengapa-jarum-suntik-harus-diganti-setelah-dipakai',category:'Kesehatan',image:'/assets/articles/syringe-safety.png',
+    slug:'mengapa-jarum-suntik-harus-diganti-setelah-dipakai',category:'Kesehatan',image:'/assets/articles/syringe-safety.webp',
     excerpt:'Ringkasan artikel TOC mengenai kebersihan, keselamatan, dan alasan jarum suntik tidak digunakan kembali setelah pemakaian.',
     blocks:[
       {type:'paragraph',text:'Artikel TOC membahas alasan penggantian jarum suntik setelah digunakan. Pokok bahasannya berhubungan dengan kebersihan alat, risiko kontaminasi, serta kondisi fisik jarum setelah pemakaian.'},
@@ -25,7 +25,7 @@ const summaries=[
     ],
   },
   {
-    slug:'merayakan-46-tahun-pt-tamara-overseas-corporindo-jejak-sukses-dan-harapan-masa-depan',category:'Perusahaan',image:'/assets/articles/toc-anniversary.png',
+    slug:'merayakan-46-tahun-pt-tamara-overseas-corporindo-jejak-sukses-dan-harapan-masa-depan',category:'Perusahaan',image:'/assets/articles/toc-anniversary.webp',
     excerpt:'Arsip publikasi perusahaan mengenai perjalanan TOC, kerja sama tim, dan komitmen terhadap kebutuhan alat kesehatan.',
     blocks:[
       {type:'paragraph',text:'Publikasi perusahaan ini mengangkat perayaan ulang tahun TOC dan refleksi perjalanan usahanya. Artikel menempatkan dedikasi karyawan, hubungan dengan mitra, dan kebutuhan pelanggan sebagai bagian dari cerita perusahaan.'},

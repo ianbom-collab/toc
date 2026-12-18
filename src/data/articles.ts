@@ -7,7 +7,7 @@ export const articles: Article[] = [
     "source": "https://www.toc.co.id/apa-itu-earthquake-simulator-unit/",
     "slug": "apa-itu-earthquake-simulator-unit",
     "category": "Teknologi",
-    "image": "/assets/products/earthquake-simulator.png",
+    "image": "/assets/products/earthquake-simulator.webp",
     "excerpt": "Mengenal teknologi simulasi gempa dan perannya dalam pembelajaran serta penelitian respons struktur bangunan.",
     "blocks": [
       {
@@ -38,7 +38,7 @@ export const articles: Article[] = [
     "source": "https://www.toc.co.id/mengapa-jarum-suntik-harus-diganti-setelah-dipakai/",
     "slug": "mengapa-jarum-suntik-harus-diganti-setelah-dipakai",
     "category": "Kesehatan",
-    "image": "/assets/articles/syringe-safety.png",
+    "image": "/assets/articles/syringe-safety.webp",
     "excerpt": "Ringkasan artikel TOC mengenai kebersihan, keselamatan, dan alasan jarum suntik tidak digunakan kembali setelah pemakaian.",
     "blocks": [
       {
@@ -69,7 +69,7 @@ export const articles: Article[] = [
     "source": "https://www.toc.co.id/merayakan-46-tahun-pt-tamara-overseas-corporindo-jejak-sukses-dan-harapan-masa-depan/",
     "slug": "merayakan-46-tahun-pt-tamara-overseas-corporindo-jejak-sukses-dan-harapan-masa-depan",
     "category": "Perusahaan",
-    "image": "/assets/articles/toc-anniversary.png",
+    "image": "/assets/articles/toc-anniversary.webp",
     "excerpt": "Arsip publikasi perusahaan mengenai perjalanan TOC, kerja sama tim, dan komitmen terhadap kebutuhan alat kesehatan.",
     "blocks": [
       {
